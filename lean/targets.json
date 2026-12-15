@@ -12,21 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "b0c32385ad51136d0b6d7285d5aa4a14c6ce339167d37f304591c3a43ad07d28",
-      "source": {
-        "revision": "b0d44138e0bb6cf6e35f3a934abad3bfbdd8f0fc",
-        "path": "README.md",
-        "sha256": "2f2b5f9bffaa94ab808c310c0e3212e3c0f48de629250bcf68baacb874875103",
-        "authors": [
-          "Oswin Aichholzer",
-          "Franz Aurenhammer",
-          "Hannes Krasser",
-          "Bettina Speckmann"
-        ],
-        "locator": "Problem 40, Partial and Related Results, minimum in convex position",
-        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Hannes Krasser and Bettina Speckmann. Their conference paper proves the minimum in Corollary 1."
-      },
       "reading": {
         "en": {
           "statement": "Among all planar sets of the same number of points in general position, with at least three points, every set in convex position has at most as many pointed pseudotriangulations as any other such set.",
@@ -38,7 +23,46 @@
           "title": "凸位置使尖伪三角剖分的数量最少",
           "value": "用凸位置点集的计数为所有同样大小的点集给出下界。这个极值问题和同一点集上两类剖分数量的比较可以分别研究。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The three-point case consists of a single triangle. The cited Theorem 1 starts at four points. Corollary 1 gives the desired comparison and also characterizes the minimizers. Both configurations may be convex, or even identical. Collinear triples and repeated vertices are excluded.",
+        "correspondence": {
+          "conclusion": "The pointed count for every convex configuration is at most the pointed count for every configuration of the same size. Taking both configurations convex, the reverse comparison follows by swapping them.",
+          "correspondence": "Every finite point set admits an indexing. Relabelling transports its edge sets bijectively and preserves crossing, pointedness and maximality. Thus cardinalities are independent of the index choices. The graph characterization in Section 1 identifies exactly the minimum-edge pseudotriangulations in TOPP.",
+          "definitions": "Nonzero determinants encode general position. Two distinct straight edges cross properly exactly when both pairs of determinant signs are opposite. At a pointed vertex all incident rays fit in an open half-plane. Maximality is inclusion among graphs with all these properties. The finite subtype counts each distinct edge set once.",
+          "hypotheses": "The shared index type enforces equal cardinalities. Injectivity excludes coincidences. The first configuration has a strict exposing linear functional at each point. No convexity condition is imposed on the second.",
+          "reviewer": "site-review-b-epBJs9V4UyK6Oyl99OEM1veHDYDDkOCxYCmI6CbXg",
+          "scope": "TOPP cites the direction that convex position attains the minimum. The converse from Corollary 1 and the version counting all pseudotriangulations in Corollary 2 are outside this quotation. The same-set comparison with ordinary triangulations, its equality case and the checks up to ten points concern different statements.",
+          "source_statement": "Among all planar sets of the same number of points in general position, with at least three points, every set in convex position has at most as many pointed pseudotriangulations as any other such set."
+        },
+        "dependencies": "Aichholzer, Aurenhammer, Krasser and Speckmann, Introduction, characterize minimum pseudotriangulations as maximal pointed plane graphs. Their Theorem 1 and Corollary 1 prove the extremal claim. On finite configurations a point is extreme exactly when some linear functional has a strict maximum there.",
+        "domains": "Two injectively indexed configurations of the same finite size at least three in the real plane, each in general position. Undirected straight edges are represented by symmetric irreflexive relations on the fixed indices.",
+        "evidence": {
+          "audit_sha256": "749ec77d9f2fd8e3dfdc074a7295d9162cb47a43f5eac898bbc6290496ab4e37",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9181987def061f71b60ee817ec791e08f660935e12ce5dd343c67fa9de836e27"
+        },
+        "nonvacuity": "A convex quadrilateral has two pointed pseudotriangulations. Three outer vertices with a fourth strictly inside have three, as in the cited proof. The comparison can be strict.",
+        "preparer": "site-publication-b0d44138e0bb6cf6e35f3a934abad3bfbdd8f0fc",
+        "reviewer": "site-review-b-epBJs9V4UyK6Oyl99OEM1veHDYDDkOCxYCmI6CbXg",
+        "source_sha256": "2f2b5f9bffaa94ab808c310c0e3212e3c0f48de629250bcf68baacb874875103",
+        "target_digest": "b0c32385ad51136d0b6d7285d5aa4a14c6ce339167d37f304591c3a43ad07d28"
+      },
+      "source": {
+        "authors": [
+          "Oswin Aichholzer",
+          "Franz Aurenhammer",
+          "Hannes Krasser",
+          "Bettina Speckmann"
+        ],
+        "locator": "Problem 40, Partial and Related Results, minimum in convex position",
+        "path": "README.md",
+        "prior_credit": "The Open Problems Project credits Oswin Aichholzer, Franz Aurenhammer, Hannes Krasser and Bettina Speckmann. Their conference paper proves the minimum in Corollary 1.",
+        "revision": "b0d44138e0bb6cf6e35f3a934abad3bfbdd8f0fc",
+        "sha256": "2f2b5f9bffaa94ab808c310c0e3212e3c0f48de629250bcf68baacb874875103"
+      },
+      "state": "ready",
+      "target_digest": "b0c32385ad51136d0b6d7285d5aa4a14c6ce339167d37f304591c3a43ad07d28"
     }
   }
 }
