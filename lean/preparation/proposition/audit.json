@@ -1,0 +1,97 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "position",
+      "conclusion": "The convex comparator has every point exposed and is compared against arbitrary general-position configurations of the same size.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "plane",
+      "conclusion": "The crossed-segment test checks opposite signed determinants at each pair of endpoints.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "pointed",
+      "conclusion": "Every vertex has all incident rays in a strict open half-plane of its drawing.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "maximal",
+      "conclusion": "Pointed and noncrossing graphs are considered maximal under edge addition that retains those properties.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "count",
+      "conclusion": "The finite cardinality counts labeled spanning graphs by their edges without ordering the segments.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "convex",
+      "conclusion": "Each original point is exposed by a supporting functional that is strictly larger there than on the other points.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Empty, singleton and two-point configurations have the same unique maximal graph in both counted classes if in scope. The convex-minimum target starts at three.",
+      "clause": "minimize",
+      "conclusion": "Every convex configuration of the given size has a pointed count no larger than the other configuration.",
+      "definitions": "The determinant test excludes crossings. Pointedness places every incident edge in an open half-plane. Maximality is by edge inclusion.",
+      "dependencies": "Lean 4.35.0 elaborated the exact target. The survey characterizes pointed pseudotriangulations by maximal pointed noncrossing graphs.",
+      "hypotheses": "Distinct labels designate distinct points. General position excludes collinear triples, so overlaps or a vertex inside a segment cannot occur.",
+      "nonvacuity": "Convex polygons give admissible finite examples. Lean additionally checked finiteness of the graph type and of its subtype of maximal graphs.",
+      "quantifiers": "The size and planar labels range universally, subject to general position and the stated restrictions for this claim.",
+      "scope_and_credit": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9181987def061f71b60ee817ec791e08f660935e12ce5dd343c67fa9de836e27",
+  "repository": "lean4human/L4H-20261215-183430-4927-ConvexPositionMinimizesPointedPseudotriangulations",
+  "reviewer_operation": "site-review-b-epBJs9V4UyK6Oyl99OEM1veHDYDDkOCxYCmI6CbXg",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Aichholzer and coauthors give the convex minimum as Corollary 1. Theorem 3.7 of the survey independently states the exact comparison between any point set in general position and the convex polygon of the same size. The Lean proposition fixes the size and compares pointed counts for two configurations, requiring convexity only on the designated minimizing side. https://arxiv.org/pdf/math/0612672v2",
+  "source_digest": "2f2b5f9bffaa94ab808c310c0e3212e3c0f48de629250bcf68baacb874875103",
+  "target_id": "proposition"
+}
